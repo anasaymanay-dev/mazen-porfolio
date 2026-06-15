@@ -1,0 +1,100 @@
+.contact {
+  padding: 120px 0;
+}
+
+.contact-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.contact-left span {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.contact-left h2 {
+  margin-top: 1rem;
+
+  font-size: 3rem;
+
+  line-height: 1.2;
+}
+
+.contact-left p {
+  margin-top: 1.5rem;
+
+  color: var(--text-secondary);
+
+  line-height: 1.8;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 2rem;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1.3rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+
+  gap: 1rem;
+}
+
+.info-item svg {
+  color: var(--primary);
+
+  font-size: 1.3rem;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+
+  display: flex;
+  gap: 1rem;
+}
+
+.socials a {
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: var(--bg-card);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background: var(--primary);
+
+  transform: translateY(-5px);
+}
+
+@media (max-width: 992px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-left h2 {
+    font-size: 2.3rem;
+  }
+}
